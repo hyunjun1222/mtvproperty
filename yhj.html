@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M.T.V 대진공인중개사 - 매물 중개 사이트</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f4f6f8;
+    }
+    header {
+        background: #2b4c7e;
+        color: white;
+        padding: 20px; 
+        text-align: center;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 1.6rem;
+    }
+    main {
+        max-width: 1000px;
+        margin: auto;
+        padding: 20px;
+    }
+    section {
+        background: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+        margin-top: 0;
+        color: #2b4c7e;
+    }
+    label {
+        display: block;
+        margin: 8px 0 4px;
+    }
+    input, textarea, select {
+        width: 100%;
+        padding: 8px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+    button {
+        background: #2b4c7e;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+    button:hover {
+        background: #1f3558;
+    }
+    .map-container {
+        width: 100%;
+        height: 300px;
+        background: #ddd;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #555;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>공장 · 토지 중개 전문 | NPL 투자 전문</h1>
+    <p>M.T.V 대진공인중개사 사무소</p>
+</header>
+
+<main>
+    <!-- 사무소 정보 -->
+    <section>
+        <h2>사무소 정보</h2>
+        <p><strong>대표:</strong> 공인중개사 봉효재</p>
+        <p><strong>개설등록번호:</strong> 제41390-2021-00017호</p>
+        <p><strong>주소:</strong> 경기도 시흥시 거북섬2길 5, 109호 (MTV프라자)</p>
+        <p><strong>전화:</strong> 031-501-2220 | <strong>팩스:</strong> 031-501-2224</p>
+    </section>
+
+    <!-- 매물 매수/임대/입차 의뢰 -->
+    <section>
+        <h2>매물 매수 · 임대 · 입차 의뢰</h2>
+        <form>
+            <label>매물 타입</label>
+            <select>
+                <option>매도</option>
+                <option>매수</option>
+                <option>임대</option>
+                <option>입차</option>
+            </select>
+
+            <label>소재지</label>
+            <input type="text" placeholder="시/도, 시, 동, 지번 입력">
+
+            <label>요청 내용</label>
+            <textarea placeholder="요청하실 내용을 입력해주세요"></textarea>
+
+            <label>연락처</label>
+            <input type="text" placeholder="010-xxxx-xxxx">
+
+            <button type="submit">의뢰하기</button>
+        </form>
+    </section>
+
+    <!-- 매물 정보 보기 -->
+    <section>
+        <h2>매물 정보</h2>
+        <form>
+            <label>소재지</label>
+            <input type="text" placeholder="시/도, 시, 동, 지번 입력">
+
+            <label>토지면적</label>
+            <input type="text">
+
+            <label>전유면적</label>
+            <input type="text">
+
+            <label>층수</label>
+            <input type="text" placeholder="총 층 / 해당 층">
+
+            <label>도로 상황</label>
+            <input type="text">
+
+            <label>중고 여부</label>
+            <select>
+                <option>신축</option>
+                <option>중고</option>
+            </select>
+
+            <label>진출입</label>
+            <input type="text">
+
+            <label>전력</label>
+            <input type="text">
+
+            <label>호이스트</label>
+            <input type="text">
+
+            <label>오폐수</label>
+            <input type="text">
+
+            <label>도장</label>
+            <input type="text">
+
+            <label>기타 사항</label>
+            <textarea></textarea>
+
+            <button type="submit">검색</button>
+        </form>
+    </section>
+
+
+       <title>부동산 지도</title>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY"></script>
+    <script>
+        function initMap() {
+            var location = { lat: 37.5665, lng: 126.9780 }; // 서울 좌표
+            var map = new google.maps.Map(document.getElementById('map'), {
+                zoom: 14,
+                center: location
+            });
+            var marker = new google.maps.Marker({ position: location, map: map });
+        }
+    </script>
+</head>
+<body onload="initMap()">
+    <h1>매물 위치</h1>
+    <div id="map" style="width: 100%; height: 500px;"></div>
+</main>
+
+</body>
+</html>
